@@ -1,0 +1,459 @@
+{
+ "updated": "2026-12-05T18:54",
+ "week": 13,
+ "team": "Muddy Bottoms",
+ "league": "Unlucky Fantasy Football League",
+ "armed": true,
+ "auto_lineup": true,
+ "auto_waivers": true,
+ "dashboard_url": "http://100.119.165.16:8765/dj6mIr4fiFWzv0Q5Hezd0BZN/",
+ "projected": 107.0,
+ "current_lineup": 105.7,
+ "bench_gain": 1.2,
+ "win_probability": 0.27,
+ "opponent": "Mister O",
+ "matchup": "107 to 126",
+ "moves": [
+  "Josh Cameron WR\u2192BE",
+  "Keenan Allen BE\u2192WR"
+ ],
+ "starters": [
+  {
+   "slot": "QB",
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "nfl": "ATL",
+   "ep": 11.8,
+   "actual": null,
+   "game": "pending",
+   "status": "QUESTIONABLE",
+   "sleeper": "Questionable"
+  },
+  {
+   "slot": "RB",
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "nfl": "SF",
+   "ep": 20.8,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "RB",
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "nfl": "MIN",
+   "ep": 12.9,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "WR",
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "nfl": "DAL",
+   "ep": 14.2,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "WR",
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "nfl": "SF",
+   "ep": 8.7,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "TE",
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "nfl": "ATL",
+   "ep": 8.4,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "DST",
+   "name": "Buccaneers D/ST",
+   "pos": "DST",
+   "nfl": "TB",
+   "ep": 9.5,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "K",
+   "name": "Jake Bates",
+   "pos": "K",
+   "nfl": "DET",
+   "ep": 10.3,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "FLEX",
+   "name": "Travis Etienne Jr.",
+   "pos": "RB",
+   "nfl": "NO",
+   "ep": 10.4,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  }
+ ],
+ "bench": [
+  {
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "ep": 8.3,
+   "ros": 3.7,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "ep": 8.2,
+   "ros": 4.7,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "ep": 7.5,
+   "ros": 3.9,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "ep": 7.5,
+   "ros": 6.3,
+   "actual": null,
+   "game": "pending",
+   "status": "QUESTIONABLE"
+  },
+  {
+   "name": "Austin Ekeler",
+   "pos": "RB",
+   "ep": 7.3,
+   "ros": 3.8,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "KC Concepcion",
+   "pos": "WR",
+   "ep": 6.1,
+   "ros": 4.0,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "ep": 0.0,
+   "ros": 2.2,
+   "actual": null,
+   "game": "pending",
+   "status": "OUT"
+  }
+ ],
+ "waiver_priority": "#10 of 10",
+ "targets": [
+  {
+   "add": "Emanuel Wilson",
+   "pos": "RB",
+   "nfl": "SEA",
+   "drop": "Austin Ekeler",
+   "score": 4.3,
+   "wk": 0.0,
+   "ros": 2.3,
+   "adds_24h": 550026,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+2.3 ppg rest of season over Austin Ekeler; 550,026 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Treylon Burks",
+   "pos": "WR",
+   "nfl": "WSH",
+   "drop": "Austin Ekeler",
+   "score": 2.8,
+   "wk": 0.0,
+   "ros": 1.0,
+   "adds_24h": 144445,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+1.0 ppg rest of season over Austin Ekeler; 144,445 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Elic Ayomanor",
+   "pos": "WR",
+   "nfl": "TEN",
+   "drop": "Austin Ekeler",
+   "score": 2.6,
+   "wk": 0.0,
+   "ros": 0.9,
+   "adds_24h": 77948,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+0.9 ppg rest of season over Austin Ekeler; 77,948 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Cade Otton",
+   "pos": "TE",
+   "nfl": "TB",
+   "drop": "Austin Ekeler",
+   "score": 2.6,
+   "wk": 0.0,
+   "ros": 1.2,
+   "adds_24h": 12990,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+1.2 ppg rest of season over Austin Ekeler"
+  },
+  {
+   "add": "Cooper Kupp",
+   "pos": "WR",
+   "nfl": "SEA",
+   "drop": "Austin Ekeler",
+   "score": 2.6,
+   "wk": 0.0,
+   "ros": 1.1,
+   "adds_24h": 19290,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+1.1 ppg rest of season over Austin Ekeler"
+  },
+  {
+   "add": "RJ Harvey",
+   "pos": "RB",
+   "nfl": "DEN",
+   "drop": "Austin Ekeler",
+   "score": 2.6,
+   "wk": 0.0,
+   "ros": 1.0,
+   "adds_24h": 30436,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+1.0 ppg rest of season over Austin Ekeler; 30,436 adds on Sleeper in 24h \u2014 market is moving; note: questionable"
+  },
+  {
+   "add": "Devaughn Vele",
+   "pos": "WR",
+   "nfl": "NO",
+   "drop": "Austin Ekeler",
+   "score": 2.5,
+   "wk": 0.0,
+   "ros": 0.8,
+   "adds_24h": 69111,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+0.8 ppg rest of season over Austin Ekeler; 69,111 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Hunter Henry",
+   "pos": "TE",
+   "nfl": "NE",
+   "drop": "Austin Ekeler",
+   "score": 2.4,
+   "wk": 0.0,
+   "ros": 0.9,
+   "adds_24h": 15159,
+   "pool": "FREEAGENT",
+   "advice": "Free agent \u2014 adding him costs nothing and keeps your waiver spot.",
+   "reason": "+0.9 ppg rest of season over Austin Ekeler"
+  }
+ ],
+ "trades": [
+  {
+   "partner": "Black Lives Matter",
+   "give": [
+    "Brock Bowers (TE, LV) [OUT]"
+   ],
+   "get": [
+    "Sam Darnold (QB, SEA)"
+   ],
+   "my_gain": 3.6,
+   "their_gain": 0.0,
+   "pitch": "Offer Brock Bowers for Sam Darnold \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Matt's Magnificent Team",
+   "give": [
+    "Samaje Perine (RB, CIN)"
+   ],
+   "get": [
+    "Jordan Love (QB, GB)"
+   ],
+   "my_gain": 3.1,
+   "their_gain": 0.3,
+   "pitch": "Offer Samaje Perine for Jordan Love \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Matt's Magnificent Team",
+   "give": [
+    "Travis Etienne Jr. (RB, NO)"
+   ],
+   "get": [
+    "Jared Goff (QB, DET)"
+   ],
+   "my_gain": 3.0,
+   "their_gain": 0.4,
+   "pitch": "Offer Travis Etienne Jr. for Jared Goff \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Black Lives Matter",
+   "give": [
+    "Kyle Pitts Sr. (TE, ATL)"
+   ],
+   "get": [
+    "Joe Burrow (QB, CIN) [QUESTIONABLE]"
+   ],
+   "my_gain": 2.5,
+   "their_gain": 0.1,
+   "pitch": "Offer Kyle Pitts Sr. for Joe Burrow \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Leroy Bickerstaff",
+   "give": [
+    "Brock Bowers (TE, LV) [OUT]"
+   ],
+   "get": [
+    "Patrick Mahomes (QB, KC)"
+   ],
+   "my_gain": 2.1,
+   "their_gain": 0.0,
+   "pitch": "Offer Brock Bowers for Patrick Mahomes \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Mister O",
+   "give": [
+    "Brock Bowers (TE, LV) [OUT]"
+   ],
+   "get": [
+    "Caleb Williams (QB, CHI)"
+   ],
+   "my_gain": 1.5,
+   "their_gain": 0.0,
+   "pitch": "Offer Brock Bowers for Caleb Williams \u2014 roughly even for them; sell it on fit."
+  }
+ ],
+ "pending_claims": [
+  "Sam Darnold for C.J. Stroud",
+  "AJ Barner for Michael Mayer"
+ ],
+ "claims_process": "tomorrow ~3:30 AM",
+ "recent_decisions": [
+  {
+   "at": "Sat 12/05 05:09",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Devin Singletary / drop Dylan Sampson",
+   "result": "ok"
+  },
+  {
+   "at": "Sat 12/05 04:38",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Keenan Allen / drop Sean Tucker",
+   "result": "ok"
+  },
+  {
+   "at": "Fri 12/04 04:40",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Austin Ekeler / drop Brian Thomas Jr.",
+   "result": "ok"
+  },
+  {
+   "at": "Fri 12/04 04:10",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Sean Tucker / drop Tyrone Tracy Jr.",
+   "result": "ok"
+  },
+  {
+   "at": "Thu 12/03 04:10",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Tyrone Tracy Jr. / drop Josh Johnson",
+   "result": "ok"
+  },
+  {
+   "at": "Thu 12/03 03:40",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Michael Penix Jr. / drop C.J. Stroud",
+   "result": "ok"
+  },
+  {
+   "at": "Wed 12/02 03:40",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "added (free agent) Buccaneers D/ST / drop Giants D/ST",
+   "result": "ok"
+  },
+  {
+   "at": "Wed 12/02 03:40",
+   "kind": "lineup",
+   "executed": true,
+   "summary": "+8.6: Brock Bowers TE\u2192BE; Kyle Pitts Sr. BE\u2192TE",
+   "result": "ok"
+  },
+  {
+   "at": "Wed 12/02 03:10",
+   "kind": "waiver",
+   "executed": true,
+   "summary": "claimed (waivers) AJ Barner / drop Michael Mayer",
+   "result": "ok"
+  },
+  {
+   "at": "Tue 12/01 15:12",
+   "kind": "lineup",
+   "executed": true,
+   "summary": "+1.5: DK Metcalf WR\u2192BE; Josh Cameron BE\u2192WR",
+   "result": "ok"
+  },
+  {
+   "at": "Tue 12/01 08:06",
+   "kind": "lineup",
+   "executed": true,
+   "summary": "+0.0: DK Metcalf BE\u2192WR; Josh Cameron WR\u2192BE",
+   "result": "ok"
+  },
+  {
+   "at": "Tue 12/01 06:05",
+   "kind": "lineup",
+   "executed": true,
+   "summary": "+0.0: DK Metcalf WR\u2192BE; Josh Cameron BE\u2192WR",
+   "result": "ok"
+  }
+ ],
+ "espn_auth_ok": true
+}

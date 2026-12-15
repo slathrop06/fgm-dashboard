@@ -1,0 +1,459 @@
+{
+ "updated": "2026-12-15T12:08",
+ "week": 15,
+ "team": "Muddy Bottoms",
+ "league": "Unlucky Fantasy Football League",
+ "armed": true,
+ "auto_lineup": true,
+ "auto_waivers": true,
+ "dashboard_url": "http://100.119.165.16:8765/dj6mIr4fiFWzv0Q5Hezd0BZN/",
+ "projected": 107.9,
+ "current_lineup": 98.7,
+ "bench_gain": 9.2,
+ "win_probability": 0.52,
+ "opponent": "Toe Burrow",
+ "matchup": "108 to 106",
+ "moves": [
+  "CeeDee Lamb BE\u2192WR",
+  "KC Concepcion WR\u2192BE",
+  "RJ Harvey BE\u2192RB",
+  "Jordan Mason FLEX\u2192BE",
+  "Dylan Sampson RB\u2192BE",
+  "Pat Bryant BE\u2192FLEX"
+ ],
+ "starters": [
+  {
+   "slot": "QB",
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "nfl": "PHI",
+   "ep": 7.8,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "RB",
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "nfl": "SF",
+   "ep": 22.9,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "RB",
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "nfl": "DEN",
+   "ep": 10.1,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "WR",
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "nfl": "CIN",
+   "ep": 15.6,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "WR",
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "nfl": "DAL",
+   "ep": 11.1,
+   "actual": null,
+   "game": "pending",
+   "status": "QUESTIONABLE",
+   "sleeper": "Questionable"
+  },
+  {
+   "slot": "TE",
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "nfl": "LV",
+   "ep": 12.1,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "DST",
+   "name": "Buccaneers D/ST",
+   "pos": "DST",
+   "nfl": "TB",
+   "ep": 10.0,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "K",
+   "name": "Jake Bates",
+   "pos": "K",
+   "nfl": "DET",
+   "ep": 7.8,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  },
+  {
+   "slot": "FLEX",
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "nfl": "DEN",
+   "ep": 10.5,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE",
+   "sleeper": null
+  }
+ ],
+ "bench": [
+  {
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "ep": 8.6,
+   "ros": 4.1,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "KC Concepcion",
+   "pos": "WR",
+   "ep": 8.2,
+   "ros": 4.2,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Travis Etienne Jr.",
+   "pos": "RB",
+   "ep": 7.6,
+   "ros": 4.5,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "ep": 7.1,
+   "ros": 3.2,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "ep": 5.7,
+   "ros": 2.3,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "ep": 5.7,
+   "ros": 2.9,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  },
+  {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "ep": 1.3,
+   "ros": 0.7,
+   "actual": null,
+   "game": "pending",
+   "status": "ACTIVE"
+  }
+ ],
+ "waiver_priority": "#8 of 10",
+ "targets": [
+  {
+   "add": "Geno Smith",
+   "pos": "QB",
+   "nfl": "NYJ",
+   "drop": "Joe Milton III",
+   "score": 27.0,
+   "wk": 13.9,
+   "ros": 4.5,
+   "adds_24h": 38548,
+   "pool": "WAIVERS",
+   "advice": "Worth your #8: he starts for you this week.",
+   "reason": "+13.9 to this week's lineup; +4.5 ppg rest of season over Joe Milton III; 38,548 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Kirk Cousins",
+   "pos": "QB",
+   "nfl": "MIN",
+   "drop": "Joe Milton III",
+   "score": 25.1,
+   "wk": 12.6,
+   "ros": 4.8,
+   "adds_24h": 11152,
+   "pool": "WAIVERS",
+   "advice": "Worth your #8: he starts for you this week.",
+   "reason": "+12.6 to this week's lineup; +4.8 ppg rest of season over Joe Milton III"
+  },
+  {
+   "add": "Shedeur Sanders",
+   "pos": "QB",
+   "nfl": "CLE",
+   "drop": "Joe Milton III",
+   "score": 16.6,
+   "wk": 7.6,
+   "ros": 3.5,
+   "adds_24h": 72872,
+   "pool": "WAIVERS",
+   "advice": "Worth your #8: he starts for you this week.",
+   "reason": "+7.6 to this week's lineup; +3.5 ppg rest of season over Joe Milton III; 72,872 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Spencer Rattler",
+   "pos": "QB",
+   "nfl": "NO",
+   "drop": "Joe Milton III",
+   "score": 10.0,
+   "wk": 4.9,
+   "ros": 1.0,
+   "adds_24h": 57392,
+   "pool": "WAIVERS",
+   "advice": "Worth your #8: he starts for you this week.",
+   "reason": "+4.9 to this week's lineup; +1.0 ppg rest of season over Joe Milton III; 57,392 adds on Sleeper in 24h \u2014 market is moving"
+  },
+  {
+   "add": "Andy Dalton",
+   "pos": "QB",
+   "nfl": "ATL",
+   "drop": "Joe Milton III",
+   "score": 9.1,
+   "wk": 4.0,
+   "ros": 1.8,
+   "adds_24h": 11788,
+   "pool": "WAIVERS",
+   "advice": "Worth your #8: he starts for you this week.",
+   "reason": "+4.0 to this week's lineup; +1.8 ppg rest of season over Joe Milton III"
+  },
+  {
+   "add": "Trey Smack",
+   "pos": "K",
+   "nfl": "GB",
+   "drop": "Jake Bates",
+   "score": 5.8,
+   "wk": 2.5,
+   "ros": 0.7,
+   "adds_24h": 10476,
+   "pool": "WAIVERS",
+   "advice": "Starts for you this week (+2.5) and he's contested (10,476 adds/24h, 8% rostered) \u2014 worth #8 \u2192 #10.",
+   "reason": "+2.5 to this week's lineup"
+  },
+  {
+   "add": "Justin Tucker",
+   "pos": "K",
+   "nfl": "KC",
+   "drop": "Jake Bates",
+   "score": 4.4,
+   "wk": 1.6,
+   "ros": 0.6,
+   "adds_24h": 8430,
+   "pool": "WAIVERS",
+   "advice": "Starts for you this week (+1.6) and he's contested (8,430 adds/24h, 9% rostered) \u2014 worth #8 \u2192 #10.",
+   "reason": "+1.6 to this week's lineup"
+  },
+  {
+   "add": "Brandon McManus",
+   "pos": "K",
+   "nfl": "LAR",
+   "drop": "Jake Bates",
+   "score": 4.2,
+   "wk": 1.6,
+   "ros": 0.3,
+   "adds_24h": 10080,
+   "pool": "WAIVERS",
+   "advice": "Starts for you this week (+1.6) and he's contested (10,080 adds/24h, 1% rostered) \u2014 worth #8 \u2192 #10.",
+   "reason": "+1.7 to this week's lineup"
+  }
+ ],
+ "trades": [
+  {
+   "partner": "King Trump",
+   "give": [
+    "RJ Harvey (RB, DEN)"
+   ],
+   "get": [
+    "Bo Nix (QB, DEN)"
+   ],
+   "my_gain": 5.7,
+   "their_gain": -0.5,
+   "pitch": "Offer RJ Harvey for Bo Nix \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Toe Burrow",
+   "give": [
+    "Dalton Kincaid (TE, BUF)"
+   ],
+   "get": [
+    "Patrick Mahomes (QB, KC) [QUESTIONABLE]"
+   ],
+   "my_gain": 5.3,
+   "their_gain": -0.4,
+   "pitch": "Offer Dalton Kincaid for Patrick Mahomes \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "King Trump",
+   "give": [
+    "Dylan Sampson (RB, CLE)"
+   ],
+   "get": [
+    "Matthew Stafford (QB, LAR)"
+   ],
+   "my_gain": 5.0,
+   "their_gain": 0.0,
+   "pitch": "Offer Dylan Sampson for Matthew Stafford \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Toe Burrow",
+   "give": [
+    "Dylan Sampson (RB, CLE)"
+   ],
+   "get": [
+    "Bryce Young (QB, CAR)"
+   ],
+   "my_gain": 4.9,
+   "their_gain": 0.0,
+   "pitch": "Offer Dylan Sampson for Bryce Young \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "Toe Burrow",
+   "give": [
+    "Dylan Sampson (RB, CLE)"
+   ],
+   "get": [
+    "Dak Prescott (QB, DAL)"
+   ],
+   "my_gain": 4.7,
+   "their_gain": 0.0,
+   "pitch": "Offer Dylan Sampson for Dak Prescott \u2014 roughly even for them; sell it on fit."
+  },
+  {
+   "partner": "King Trump",
+   "give": [
+    "Dylan Sampson (RB, CLE)"
+   ],
+   "get": [
+    "Baker Mayfield (QB, TB)"
+   ],
+   "my_gain": 4.7,
+   "their_gain": 0.0,
+   "pitch": "Offer Dylan Sampson for Baker Mayfield \u2014 roughly even for them; sell it on fit."
+  }
+ ],
+ "pending_claims": [],
+ "recent_decisions": [
+  {
+   "at": "Mon 12/14 12:36",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 12:25",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 12:15",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 12:05",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:55",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:45",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:34",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:24",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:14",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 11:04",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 10:54",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  },
+  {
+   "at": "Mon 12/14 10:44",
+   "kind": "waiver",
+   "executed": false,
+   "summary": "claim Josh Cameron / drop Keon Coleman",
+   "result": "Write failed 409: {\"messages\":[\"Roster transaction could not be completed, Keon Coleman is locked\"],\"details\":[{\"message\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"shortMessage\":\"Roster transaction could not be completed, Keon Coleman is locked\",\"resolution\":null,\"type\":\"TRAN_ROSTER_LOCKED\""
+  }
+ ],
+ "espn_auth_ok": true
+}
